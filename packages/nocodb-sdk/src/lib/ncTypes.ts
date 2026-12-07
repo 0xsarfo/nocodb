@@ -140,6 +140,7 @@ export interface NcRequest extends Partial<Request> {
     org_roles?: Record<string, boolean>;
     provider?: string;
     is_api_token?: boolean;
+    is_oauth_token?: boolean;
     direct_teams?: { team_id: string; path: string }[];
     is_agent?: boolean;
     acting_agent?: { id: string; title: string; role_cap?: AgentRoleCap | null };
